@@ -3,7 +3,7 @@
 R4OS is an experimental operating system for x86_64, written primarily in
 Zig and booted by Limine in long mode. Its structure and visual direction are
 inspired by the era of DOS and Windows 98, while applications, services,
-libraries, drivers, and protocols are developed as independent components.
+libraries, drivers, protocols, and subsystem hosts are developed as independent components.
 R4OS was created by R4.
 
 > [!CAUTION]
@@ -110,9 +110,9 @@ not as a broad compatibility promise.
 | [`r4os-distribution`](https://github.com/R4OSDev/r4os-distribution) | Image profiles, assembly tools, QEMU configuration, and binary releases |
 | [`r4os-docs`](https://github.com/R4OSDev/r4os-docs) | Cross-project documentation and maintained inventories |
 
-Applications, services, diagnostics, drivers, and protocols live in separate
+Applications, services, diagnostics, drivers, protocols, and subsystem hosts live in separate
 repositories named `r4os-app-*`, `r4os-service-*`, `r4os-diagnostic-*`,
-`r4os-driver-*`, and `r4os-protocol-*`.
+`r4os-driver-*`, `r4os-protocol-*`, and `r4os-subsystem-*`.
 
 ## License
 
